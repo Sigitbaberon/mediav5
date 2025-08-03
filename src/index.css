@@ -1,0 +1,5 @@
+
+/* Tailwind CSS is loaded via CDN in index.html. This file can be used for base styles or component layers if not using the CDN method. For this project, it can remain empty. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

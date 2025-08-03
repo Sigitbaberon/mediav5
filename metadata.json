@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Raxnet - Social Promotion Platform",
+  "description": "A full-stack social media promotion platform where users can create and complete tasks for coins. Built with React, Cloudflare Functions, and D1.",
+  "requestFramePermissions": []
+}
